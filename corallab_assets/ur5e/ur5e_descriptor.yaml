@@ -1,0 +1,56 @@
+# The robot descriptor defines the generalized coordinates and how to map those
+# to the underlying URDF dofs.
+
+api_version: 1.0
+
+# Defines the generalized coordinates. Each generalized coordinate is assumed
+# to have an entry in the URDF, except when otherwise specified below under
+# cspace_urdf_bridge
+cspace:
+    - shoulder_pan_joint
+    - shoulder_lift_joint
+    - elbow_joint
+    - wrist_1_joint
+    - wrist_2_joint
+    - wrist_3_joint
+
+root_link: base_link
+subtree_root_link: base_link
+
+default_q: [
+    0.000, -2.200, 1.900, -1.383, -1.570, 0.000
+]
+
+# Most dimensions of the cspace have a direct corresponding element
+# in the URDF. This list of rules defines how unspecified coordinates
+# should be extracted.
+cspace_to_urdf_rules: []
+
+active_task_spaces:
+    - base_link
+    - lift_link
+    - link_mast
+    - link_lift
+    - link_arm_l4
+    - link_arm_l3
+    - link_arm_l2
+    - link_arm_l1
+    - link_arm_l0
+    - link_aruco_inner_wrist
+    - link_aruco_top_wrist
+    - link_wrist_yaw
+    - link_wrist_yaw_bottom
+    - link_wrist_pitch
+    - link_wrist_roll
+    - link_gripper_s3_body
+    - gripper_camera_link
+    - link_aruco_d405
+    - link_gripper_finger_left
+    - link_aruco_fingertip_left
+    - link_gripper_fingertip_left
+    - link_gripper_finger_right
+    - link_aruco_fingertip_right
+    - link_gripper_fingertip_right
+    - link_grasp_center
+
+composite_task_spaces: []
