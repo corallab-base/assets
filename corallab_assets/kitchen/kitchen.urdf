@@ -1,0 +1,1836 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="kitchen">
+  <mujoco>
+    <compiler strippath="false" discardvisual="false" />
+  </mujoco>
+  <material name="kitchen_00">
+    <color rgba="0.748379 0.642167 0.49561 1" />
+  </material>
+  <material name="kitchen_01">
+    <color rgba="0.901306 0.911321 0.896244 1" />
+  </material>
+  <material name="kitchen_02">
+    <color rgba="0.168018 0.193115 0.199663 1" />
+  </material>
+  <material name="kitchen_03">
+    <color rgba="0.142826 0.461356 0.556393 1" />
+  </material>
+  <material name="kitchen_04">
+    <color rgba="0.142826 0.168018 0.175582 1" />
+  </material>
+  <material name="kitchen_05">
+    <color rgba="0.906332 0.911321 0.901306 1" />
+  </material>
+  <material name="kitchen_06">
+    <color rgba="0.728732 0.761112 0.773573 1" />
+  </material>
+  <material name="kitchen_07">
+    <color rgba="0.797738 0.826657 0.843389 1" />
+  </material>
+  <material name="kitchen_08">
+    <color rgba="0.679976 0.694361 0.687217 1" />
+  </material>
+  <material name="kitchen_09">
+    <color rgba="0.891143 0.901306 0.891143 1" />
+  </material>
+  <link name="kitchen">
+    <visual name="lower_right_back">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_back.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="lower_right_left_side">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_left_side.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_right_side">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_right_side.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_floor">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_floor.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="lower_right_compartment_ceiling">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_compartment_ceiling.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="lower_right_toe_kick">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_toe_kick.obj" />
+      </geometry>
+      <material name="kitchen_02" />
+    </visual>
+    <visual name="lower_right_bottom_front_rail">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_bottom_front_rail.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_upper_front_rail">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_upper_front_rail.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_front_stile">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_front_stile.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_front_stile_001">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_front_stile_001.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_top_front">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_top_front.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_toe_kick">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_toe_kick.obj" />
+      </geometry>
+      <material name="kitchen_02" />
+    </visual>
+    <visual name="dishwasher_body">
+      <geometry>
+        <mesh filename="meshes/visual/dishwasher_body.obj" />
+      </geometry>
+      <material name="kitchen_02" />
+    </visual>
+    <visual name="dishwasher_blue_front">
+      <geometry>
+        <mesh filename="meshes/visual/dishwasher_blue_front.obj" />
+      </geometry>
+      <material name="kitchen_03" />
+    </visual>
+    <visual name="dishwasher_fascia">
+      <geometry>
+        <mesh filename="meshes/visual/dishwasher_fascia.obj" />
+      </geometry>
+      <material name="kitchen_02" />
+    </visual>
+    <visual name="dishwasher_pull">
+      <geometry>
+        <mesh filename="meshes/visual/dishwasher_pull.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="counter_left">
+      <geometry>
+        <mesh filename="meshes/visual/counter_left.obj" />
+      </geometry>
+      <material name="kitchen_05" />
+    </visual>
+    <visual name="counter_right">
+      <geometry>
+        <mesh filename="meshes/visual/counter_right.obj" />
+      </geometry>
+      <material name="kitchen_05" />
+    </visual>
+    <visual name="counter_behind_sink">
+      <geometry>
+        <mesh filename="meshes/visual/counter_behind_sink.obj" />
+      </geometry>
+      <material name="kitchen_05" />
+    </visual>
+    <visual name="counter_in_front_of_sink">
+      <geometry>
+        <mesh filename="meshes/visual/counter_in_front_of_sink.obj" />
+      </geometry>
+      <material name="kitchen_05" />
+    </visual>
+    <visual name="short_marble_backsplash">
+      <geometry>
+        <mesh filename="meshes/visual/short_marble_backsplash.obj" />
+      </geometry>
+      <material name="kitchen_05" />
+    </visual>
+    <visual name="sink_left_rim">
+      <geometry>
+        <mesh filename="meshes/visual/sink_left_rim.obj" />
+      </geometry>
+      <material name="kitchen_06" />
+    </visual>
+    <visual name="sink_right_rim">
+      <geometry>
+        <mesh filename="meshes/visual/sink_right_rim.obj" />
+      </geometry>
+      <material name="kitchen_06" />
+    </visual>
+    <visual name="sink_rear_rim">
+      <geometry>
+        <mesh filename="meshes/visual/sink_rear_rim.obj" />
+      </geometry>
+      <material name="kitchen_06" />
+    </visual>
+    <visual name="sink_front_rim">
+      <geometry>
+        <mesh filename="meshes/visual/sink_front_rim.obj" />
+      </geometry>
+      <material name="kitchen_06" />
+    </visual>
+    <visual name="sink_bowl">
+      <geometry>
+        <mesh filename="meshes/visual/sink_bowl.obj" />
+      </geometry>
+      <material name="kitchen_06" />
+    </visual>
+    <visual name="sink_drain">
+      <geometry>
+        <mesh filename="meshes/visual/sink_drain.obj" />
+      </geometry>
+      <material name="kitchen_02" />
+    </visual>
+    <visual name="curved_faucet">
+      <geometry>
+        <mesh filename="meshes/visual/curved_faucet.obj" />
+      </geometry>
+      <material name="kitchen_07" />
+    </visual>
+    <visual name="faucet_base">
+      <geometry>
+        <mesh filename="meshes/visual/faucet_base.obj" />
+      </geometry>
+      <material name="kitchen_06" />
+    </visual>
+    <visual name="upper_right_back">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_back.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="upper_right_left_side">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_left_side.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_right_side">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_right_side.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_ceiling">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_ceiling.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="upper_right_floor">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_floor.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="upper_right_shelf_1">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_shelf_1.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="upper_right_shelf_2">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_shelf_2.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="upper_right_top_frame">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_top_frame.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_bottom_frame">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_bottom_frame.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_vertical_frame">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_vertical_frame.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_vertical_frame_001">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_vertical_frame_001.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_box">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_box.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_box">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_box.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_left_side">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_side.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_right_side">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_side.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_rear">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_rear.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="sink_base_floor">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_floor.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <collision>
+      <origin xyz="-0.3 0.03 0.485" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.02 0.77" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.01 0.315 0.485" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.55 0.77" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.59 0.315 0.485" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.55 0.77" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.305 0.11" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.53 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.305 0.69" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.53 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.5 0.0625" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.06 0.075" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.58 0.1075" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.02 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.58 0.695" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.02 0.03" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.02 0.58 0.405" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.02 0.55" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.58 0.58 0.405" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.02 0.55" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.45 0.6025 0.785" rpy="0 0 0" />
+      <geometry>
+        <box size="0.86 0.019 0.15" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.45 0.5 0.0625" rpy="0 0 0" />
+      <geometry>
+        <box size="0.86 0.06 0.075" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.2 0.3075 0.4625" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.565 0.805" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.2 0.6025 0.415" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.019 0.65" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.2 0.605 0.795" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.024 0.11" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.2257 0.31 0.89" rpy="0 0 0" />
+      <geometry>
+        <box size="0.788603 0.62 0.04" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.250698 0.31 0.89" rpy="0 0 0" />
+      <geometry>
+        <box size="0.758603 0.62 0.04" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.045 0.89" rpy="0 0 0" />
+      <geometry>
+        <box size="0.702793 0.09 0.04" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.58 0.89" rpy="0 0 0" />
+      <geometry>
+        <box size="0.702793 0.08 0.04" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.495 0.0125 0.96" rpy="0 0 0" />
+      <geometry>
+        <box size="2.25 0.025 0.1" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.835531 0.315 0.9125" rpy="0 0 0" />
+      <geometry>
+        <box size="0.028939 0.48 0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.124469 0.315 0.9125" rpy="0 0 0" />
+      <geometry>
+        <box size="0.028939 0.48 0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.09 0.9125" rpy="0 0 0" />
+      <geometry>
+        <box size="0.682123 0.03 0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.54 0.9125" rpy="0 0 0" />
+      <geometry>
+        <box size="0.682123 0.03 0.007" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.0615 0.9195" rpy="0 0 0" />
+      <geometry>
+        <box size="0.08 0.043 0.009" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.03 1.735" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.02 0.72" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.01 0.185 1.735" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.29 0.76" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.59 0.185 1.735" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.29 0.76" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.18 2.105" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.28 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.18 1.4" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.28 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.18 1.62" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.28 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.18 1.84" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.28 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.32 2.09" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.02 0.05" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.3 0.32 1.3825" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.02 0.055" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.02 0.32 1.7375" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.02 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.58 0.32 1.7375" rpy="0 0 0" />
+      <geometry>
+        <box size="0.04 0.02 0.655" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.45 0.175 1.89" rpy="0 0 0" />
+      <geometry>
+        <box size="0.9 0.31 0.45" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.2 0.175 1.735" rpy="0 0 0" />
+      <geometry>
+        <box size="0.6 0.31 0.76" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.89 0.3075 0.485" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.565 0.77" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.01 0.3075 0.485" rpy="0 0 0" />
+      <geometry>
+        <box size="0.02 0.565 0.77" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.45 0.035 0.485" rpy="0 0 0" />
+      <geometry>
+        <box size="0.86 0.02 0.77" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.45 0.3075 0.11" rpy="0 0 0" />
+      <geometry>
+        <box size="0.86 0.525 0.02" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.315 0.721967" rpy="0 0 0" />
+      <geometry>
+        <box size="0.68419 0.422 0.007333" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.159092 0.315 0.816769" rpy="0 0 0" />
+      <geometry>
+        <box size="0.046508 0.422 0.192747" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.800908 0.315 0.816769" rpy="0 0 0" />
+      <geometry>
+        <box size="0.046508 0.422 0.192747" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.1245 0.816769" rpy="0 0 0" />
+      <geometry>
+        <box size="0.68419 0.045 0.192747" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 0.5055 0.816769" rpy="0 0 0" />
+      <geometry>
+        <box size="0.68419 0.045 0.192747" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.568 0.062 1.0945" rpy="0 0 0" />
+      <geometry>
+        <box size="0.2 0.024 0.355" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="1.2 0.634 0.792" rpy="0 0 0" />
+      <geometry>
+        <box size="0.38 0.018 0.018" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="room">
+    <visual name="floor">
+      <geometry>
+        <mesh filename="meshes/visual/floor.obj" />
+      </geometry>
+      <material name="kitchen_08" />
+    </visual>
+    <visual name="rear_wall">
+      <geometry>
+        <mesh filename="meshes/visual/rear_wall.obj" />
+      </geometry>
+      <material name="kitchen_09" />
+    </visual>
+    <visual name="right_wall">
+      <geometry>
+        <mesh filename="meshes/visual/right_wall.obj" />
+      </geometry>
+      <material name="kitchen_09" />
+    </visual>
+    <collision>
+      <origin xyz="0.45 0.79 -0.03" rpy="0 0 0" />
+      <geometry>
+        <box size="3.3 1.82 0.06" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.48 -0.0325 1.24" rpy="0 0 0" />
+      <geometry>
+        <box size="2.34 0.065 2.48" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.6825 0.44 1.24" rpy="0 0 0" />
+      <geometry>
+        <box size="0.065 0.88 2.48" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_left_door">
+    <inertial>
+      <origin xyz="-0.139808 0.002376 0.29" rpy="0 0 0" />
+      <mass value="2.28569" />
+      <inertia ixx="0.0673041" ixy="7.19473e-05" ixz="-1.78987e-11" iyy="0.0834734" iyz="-2.49953e-10" izz="0.0164732" />
+    </inertial>
+    <visual name="lower_left_closed_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_left_closed_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_left_closed_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_left_closed_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_left_closed_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_left_closed_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="lower_left_closed_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="lower_left_closed_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/lower_left_closed_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="-0.139 0 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.58" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0225 0.014 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.58" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.2555 0.014 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.58" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.139 0.014 0.0225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.139 0.014 0.5575" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.044 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.0295 0.215" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.0295 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="lower_right_door">
+    <inertial>
+      <origin xyz="0.139808 0.002376 0.29" rpy="0 0 0" />
+      <mass value="2.2857" />
+      <inertia ixx="0.0673042" ixy="-7.19467e-05" ixz="1.66091e-11" iyy="0.0834736" iyz="4.81631e-10" izz="0.0164732" />
+    </inertial>
+    <visual name="lower_right_closed_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_closed_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_closed_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_closed_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_closed_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="lower_right_closed_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="lower_right_closed_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="lower_right_closed_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/lower_right_closed_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="0.139 0 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.58" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2555 0.014 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.58" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0225 0.014 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.58" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.139 0.014 0.0225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.139 0.014 0.5575" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.044 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.0295 0.215" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.0295 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="sink_left_door">
+    <inertial>
+      <origin xyz="-0.214972 0.001874 0.2875" rpy="0 0 0" />
+      <mass value="3.36666" />
+      <inertia ixx="0.098751" ixy="0.000129222" ixz="-4.39242e-11" iyy="0.154735" iyz="7.17443e-10" izz="0.0563829" />
+    </inertial>
+    <visual name="sink_base_left_closed_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_left_closed_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_left_closed_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_left_closed_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_left_closed_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_left_closed_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="sink_base_left_closed_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="sink_base_left_closed_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_left_closed_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="-0.214 0 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.428 0.02 0.575" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0225 0.014 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.575" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.4055 0.014 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.575" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.214 0.014 0.0225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.214 0.014 0.5525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.386 0.044 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.386 0.0295 0.2125" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.386 0.0295 0.3625" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="sink_right_door">
+    <inertial>
+      <origin xyz="0.214972 0.001874 0.2875" rpy="0 0 0" />
+      <mass value="3.36666" />
+      <inertia ixx="0.098751" ixy="-0.000129221" ixz="4.39239e-11" iyy="0.154735" iyz="7.17443e-10" izz="0.0563829" />
+    </inertial>
+    <visual name="sink_base_right_closed_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_right_closed_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_right_closed_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_right_closed_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_right_closed_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="sink_base_right_closed_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="sink_base_right_closed_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="sink_base_right_closed_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/sink_base_right_closed_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="0.214 0 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.428 0.02 0.575" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.4055 0.014 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.575" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0225 0.014 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.575" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.214 0.014 0.0225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.214 0.014 0.5525" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.386 0.044 0.2875" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.386 0.0295 0.2125" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.386 0.0295 0.3625" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_right_unit_left_door">
+    <inertial>
+      <origin xyz="-0.139647 0.002228 0.365" rpy="0 0 0" />
+      <mass value="2.85202" />
+      <inertia ixx="0.13205" ixy="7.22212e-05" ixz="-8.34724e-10" iyy="0.152307" iyz="-1.66352e-12" izz="0.0206187" />
+    </inertial>
+    <visual name="upper_left_open_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_left_open_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_left_open_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_left_open_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_left_open_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_left_open_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="upper_left_open_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="upper_left_open_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/upper_left_open_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="-0.139 0 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0225 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.2555 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.139 0.014 0.022813" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.139 0.014 0.707187" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.044 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.0295 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.0295 0.44" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="upper_right_unit_right_door">
+    <inertial>
+      <origin xyz="0.139647 0.002228 0.365" rpy="0 0 0" />
+      <mass value="2.85203" />
+      <inertia ixx="0.13205" ixy="-7.22201e-05" ixz="1.21447e-13" iyy="0.152308" iyz="8.39795e-10" izz="0.0206187" />
+    </inertial>
+    <visual name="upper_right_open_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_open_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_open_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_open_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_open_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="upper_right_open_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="upper_right_open_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="upper_right_open_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/upper_right_open_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="0.139 0 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2555 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0225 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.139 0.014 0.022813" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.139 0.014 0.707187" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.044 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.0295 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.0295 0.44" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="center_upper_left_door">
+    <inertial>
+      <origin xyz="-0.215308 0.002145 0.21" rpy="0 0 0" />
+      <mass value="2.50361" />
+      <inertia ixx="0.0397564" ixy="0.000128332" ixz="1.25141e-11" iyy="0.0811593" iyz="4.07905e-10" izz="0.0417226" />
+    </inertial>
+    <visual name="center_upper_left_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_left_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_left_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_left_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_left_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_left_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="center_upper_left_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="center_upper_left_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_left_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="-0.214 0 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.428 0.02 0.42" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0225 0.014 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.42" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.4055 0.014 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.42" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.214 0.014 0.0225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.214 0.014 0.3975" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.386 0.044 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.386 0.0295 0.135" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.386 0.0295 0.285" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="center_upper_right_door">
+    <inertial>
+      <origin xyz="0.215308 0.002145 0.21" rpy="0 0 0" />
+      <mass value="2.50361" />
+      <inertia ixx="0.0397564" ixy="-0.000128332" ixz="-1.25141e-11" iyy="0.0811593" iyz="4.07905e-10" izz="0.0417227" />
+    </inertial>
+    <visual name="center_upper_right_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_right_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_right_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_right_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_right_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="center_upper_right_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="center_upper_right_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="center_upper_right_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/center_upper_right_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="0.214 0 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.428 0.02 0.42" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.4055 0.014 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.42" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0225 0.014 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.42" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.214 0.014 0.0225" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.214 0.014 0.3975" rpy="0 0 0" />
+      <geometry>
+        <box size="0.338 0.008 0.045" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.386 0.044 0.21" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.386 0.0295 0.135" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.386 0.0295 0.285" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_upper_left_door">
+    <inertial>
+      <origin xyz="-0.139647 0.002228 0.365" rpy="0 0 0" />
+      <mass value="2.85202" />
+      <inertia ixx="0.13205" ixy="7.22207e-05" ixz="1.28004e-11" iyy="0.152307" iyz="8.38082e-10" izz="0.0206187" />
+    </inertial>
+    <visual name="left_upper_left_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_left_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_left_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_left_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_left_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_left_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="left_upper_left_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="left_upper_left_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_left_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="-0.139 0 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.0225 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.2555 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.139 0.014 0.022813" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.139 0.014 0.707187" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.044 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.0295 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.236 0.0295 0.44" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="left_upper_right_door">
+    <inertial>
+      <origin xyz="0.139647 0.002228 0.365" rpy="0 0 0" />
+      <mass value="2.85202" />
+      <inertia ixx="0.13205" ixy="-7.22218e-05" ixz="-1.28004e-11" iyy="0.152308" iyz="8.38082e-10" izz="0.0206187" />
+    </inertial>
+    <visual name="left_upper_right_door_leaf">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_leaf.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_right_door_left">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_left.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_right_door_right">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_right.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_right_door_bottom">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_bottom.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_right_door_top">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_top.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="left_upper_right_door_handle">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="left_upper_right_door_handle_mount">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_handle_mount.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="left_upper_right_door_handle_mount_001">
+      <geometry>
+        <mesh filename="meshes/visual/left_upper_right_door_handle_mount_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="0.139 0 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.278 0.02 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.2555 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.0225 0.014 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.045 0.008 0.73" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.139 0.014 0.022813" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.139 0.014 0.707187" rpy="0 0 0" />
+      <geometry>
+        <box size="0.188 0.008 0.045625" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.044 0.365" rpy="0 0 0" />
+      <geometry>
+        <box size="0.012 0.012 0.18" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.0295 0.29" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.236 0.0295 0.44" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.029 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="drawer">
+    <inertial>
+      <origin xyz="0 -0.264589 0.073039" rpy="0 0 0" />
+      <mass value="5" />
+      <inertia ixx="0.145626" ixy="1.63639e-11" ixz="1.02579e-13" iyy="0.137689" iyz="-5.34736e-05" izz="0.265544" />
+    </inertial>
+    <visual name="closed_drawer_box">
+      <geometry>
+        <mesh filename="meshes/visual/closed_drawer_box.obj" />
+      </geometry>
+      <material name="kitchen_00" />
+    </visual>
+    <visual name="closed_lower_right_drawer_front">
+      <geometry>
+        <mesh filename="meshes/visual/closed_lower_right_drawer_front.obj" />
+      </geometry>
+      <material name="kitchen_01" />
+    </visual>
+    <visual name="drawer_handle">
+      <geometry>
+        <mesh filename="meshes/visual/drawer_handle.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="drawer_handle_mounts">
+      <geometry>
+        <mesh filename="meshes/visual/drawer_handle_mounts.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <visual name="drawer_handle_mounts_001">
+      <geometry>
+        <mesh filename="meshes/visual/drawer_handle_mounts_001.obj" />
+      </geometry>
+      <material name="kitchen_04" />
+    </visual>
+    <collision>
+      <origin xyz="0 -0.2755 0.073" rpy="0 0 0" />
+      <geometry>
+        <box size="0.556 0.551 0.146" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.0105 0.074" rpy="0 0 0" />
+      <geometry>
+        <box size="0.56 0.021 0.148" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0 0.053 0.075" rpy="0 0 0" />
+      <geometry>
+        <box size="0.16 0.012 0.012" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="0.07 0.037 0.075" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.032 0.01" />
+      </geometry>
+    </collision>
+    <collision>
+      <origin xyz="-0.07 0.037 0.075" rpy="0 0 0" />
+      <geometry>
+        <box size="0.01 0.032 0.01" />
+      </geometry>
+    </collision>
+  </link>
+  <joint name="room_joint" type="fixed">
+    <parent link="kitchen" />
+    <child link="room" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="lower_left_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="lower_left_door" />
+    <origin xyz="-0.02 0.604 0.105" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="lower_right_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="lower_right_door" />
+    <origin xyz="-0.58 0.604 0.105" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="sink_left_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="sink_left_door" />
+    <origin xyz="0.88 0.603 0.115" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="sink_right_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="sink_right_door" />
+    <origin xyz="0.02 0.603 0.115" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="upper_right_unit_left_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="upper_right_unit_left_door" />
+    <origin xyz="-0.02 0.344 1.37" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.78024" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="upper_right_unit_right_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="upper_right_unit_right_door" />
+    <origin xyz="-0.58 0.344 1.37" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="center_upper_left_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="center_upper_left_door" />
+    <origin xyz="0.88 0.344 1.68" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="center_upper_right_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="center_upper_right_door" />
+    <origin xyz="0.02 0.344 1.68" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="left_upper_left_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="left_upper_left_door" />
+    <origin xyz="1.48 0.344 1.37" rpy="0 0 0" />
+    <axis xyz="0 0 -1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="left_upper_right_door_joint" type="revolute">
+    <parent link="kitchen" />
+    <child link="left_upper_right_door" />
+    <origin xyz="0.92 0.344 1.37" rpy="0 0 0" />
+    <axis xyz="0 0 1" />
+    <limit lower="0" upper="1.5708" effort="50" velocity="3" />
+    <dynamics damping="0.5" friction="0.1" />
+  </joint>
+  <joint name="drawer_joint" type="prismatic">
+    <parent link="kitchen" />
+    <child link="drawer" />
+    <origin xyz="-0.3 0.593 0.712" rpy="0 0 0" />
+    <axis xyz="0 1 0" />
+    <limit lower="0" upper="0.4" effort="100" velocity="1" />
+    <dynamics damping="5" friction="1" />
+  </joint>
+</robot>

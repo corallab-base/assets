@@ -1,0 +1,54 @@
+# Edit this file, then run: python corallab_assets/kitchen/generate.py
+# Lengths are in cm, angles in degrees, masses in kg.
+
+measured:
+  countertop_height: 91
+  countertop_overall_width: 225      # extra width goes to the left end
+  countertop_overall_depth: 62
+  countertop_thickness: 4
+  countertop_to_tall_upper_right_door_bottom: 46
+  tall_upper_cabinet_width: 60       # right upper unit
+  central_upper_cabinet_width: 90
+  left_upper_cabinet_width: 60
+  tall_upper_cabinet_height: 76      # must equal door height + the two door recesses below
+  tall_upper_door_height: 73
+  central_short_door_height: 42
+  upper_cabinet_outer_depth: 31
+  lowest_shelf_usable_depth: 28
+  lowest_compartment_clear_height: 20
+  middle_compartment_clear_height: 20
+  top_compartment_clear_height: 24.5
+  sink_rim_width: 74
+  sink_rim_front_back_depth: 48
+  modeled_bowl_depth: 19             # below the countertop
+
+# Not measured.
+assumed:
+  upper_door_bottom_recess: 1.5
+  upper_door_top_recess: 1.5
+  shelf_board_thickness: 2
+  ceiling_board_thickness: 2
+  upper_back_wall_gap: 2
+  upper_back_panel_thickness: 2
+  lower_counter_front_overhang: 3
+  countertop_wall_side_x: -63
+  sink_center_x: 48
+  sink_center_y: 31.5
+
+# Not measured. hinge is the side the door is hinged on, seen when facing the kitchen.
+doors:
+  lower_left_door: {hinge: left, max_open: 90}
+  lower_right_door: {hinge: right, max_open: 90}
+  sink_left_door: {hinge: left, max_open: 90}
+  sink_right_door: {hinge: right, max_open: 90}
+  upper_right_unit_left_door: {hinge: left, max_open: 102}
+  upper_right_unit_right_door: {hinge: right, max_open: 90}
+  center_upper_left_door: {hinge: left, max_open: 90}
+  center_upper_right_door: {hinge: right, max_open: 90}
+  left_upper_left_door: {hinge: left, max_open: 90}
+  left_upper_right_door: {hinge: right, max_open: 90}
+drawer:
+  travel: 40
+  clearance: 0.2                     # gap between the drawer box and its housing
+  mass: 5
+door_density: 600                    # kg/m^3

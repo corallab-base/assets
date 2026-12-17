@@ -1,0 +1,1904 @@
+{
+ "units": "metres",
+ "frame": "link-local; origin is the link position in the kitchen frame with everything closed",
+ "links": {
+  "kitchen": {
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "boxes": [
+    {
+     "name": "Lower right back",
+     "center": [
+      -0.3,
+      0.03,
+      0.485
+     ],
+     "size": [
+      0.6,
+      0.02,
+      0.77
+     ]
+    },
+    {
+     "name": "Lower right left side",
+     "center": [
+      -0.01,
+      0.315,
+      0.485
+     ],
+     "size": [
+      0.02,
+      0.55,
+      0.77
+     ]
+    },
+    {
+     "name": "Lower right right side",
+     "center": [
+      -0.59,
+      0.315,
+      0.485
+     ],
+     "size": [
+      0.02,
+      0.55,
+      0.77
+     ]
+    },
+    {
+     "name": "Lower right floor",
+     "center": [
+      -0.3,
+      0.305,
+      0.11
+     ],
+     "size": [
+      0.56,
+      0.53,
+      0.02
+     ]
+    },
+    {
+     "name": "Lower right compartment ceiling",
+     "center": [
+      -0.3,
+      0.305,
+      0.69
+     ],
+     "size": [
+      0.56,
+      0.53,
+      0.02
+     ]
+    },
+    {
+     "name": "Lower right toe kick",
+     "center": [
+      -0.3,
+      0.5,
+      0.0625
+     ],
+     "size": [
+      0.56,
+      0.06,
+      0.075
+     ]
+    },
+    {
+     "name": "Lower right bottom front rail",
+     "center": [
+      -0.3,
+      0.58,
+      0.1075
+     ],
+     "size": [
+      0.6,
+      0.02,
+      0.045
+     ]
+    },
+    {
+     "name": "Lower right upper front rail",
+     "center": [
+      -0.3,
+      0.58,
+      0.695
+     ],
+     "size": [
+      0.6,
+      0.02,
+      0.03
+     ]
+    },
+    {
+     "name": "Lower right front stile",
+     "center": [
+      -0.02,
+      0.58,
+      0.405
+     ],
+     "size": [
+      0.04,
+      0.02,
+      0.55
+     ]
+    },
+    {
+     "name": "Lower right front stile",
+     "center": [
+      -0.58,
+      0.58,
+      0.405
+     ],
+     "size": [
+      0.04,
+      0.02,
+      0.55
+     ]
+    },
+    {
+     "name": "Sink base top front",
+     "center": [
+      0.45,
+      0.6025,
+      0.785
+     ],
+     "size": [
+      0.86,
+      0.019,
+      0.15
+     ]
+    },
+    {
+     "name": "Sink base toe kick",
+     "center": [
+      0.45,
+      0.5,
+      0.0625
+     ],
+     "size": [
+      0.86,
+      0.06,
+      0.075
+     ]
+    },
+    {
+     "name": "Dishwasher body",
+     "center": [
+      1.2,
+      0.3075,
+      0.4625
+     ],
+     "size": [
+      0.6,
+      0.565,
+      0.805
+     ]
+    },
+    {
+     "name": "Dishwasher blue front",
+     "center": [
+      1.2,
+      0.6025,
+      0.415
+     ],
+     "size": [
+      0.56,
+      0.019,
+      0.65
+     ]
+    },
+    {
+     "name": "Dishwasher fascia",
+     "center": [
+      1.2,
+      0.605,
+      0.795
+     ],
+     "size": [
+      0.56,
+      0.024,
+      0.11
+     ]
+    },
+    {
+     "name": "Counter left",
+     "center": [
+      1.225698,
+      0.31,
+      0.89
+     ],
+     "size": [
+      0.788603,
+      0.62,
+      0.04
+     ]
+    },
+    {
+     "name": "Counter right",
+     "center": [
+      -0.250698,
+      0.31,
+      0.89
+     ],
+     "size": [
+      0.758603,
+      0.62,
+      0.04
+     ]
+    },
+    {
+     "name": "Counter behind sink",
+     "center": [
+      0.48,
+      0.045,
+      0.89
+     ],
+     "size": [
+      0.702793,
+      0.09,
+      0.04
+     ]
+    },
+    {
+     "name": "Counter in front of sink",
+     "center": [
+      0.48,
+      0.58,
+      0.89
+     ],
+     "size": [
+      0.702793,
+      0.08,
+      0.04
+     ]
+    },
+    {
+     "name": "Short marble backsplash",
+     "center": [
+      0.495,
+      0.0125,
+      0.96
+     ],
+     "size": [
+      2.25,
+      0.025,
+      0.1
+     ]
+    },
+    {
+     "name": "Sink left rim",
+     "center": [
+      0.835531,
+      0.315,
+      0.9125
+     ],
+     "size": [
+      0.028939,
+      0.48,
+      0.007
+     ]
+    },
+    {
+     "name": "Sink right rim",
+     "center": [
+      0.124469,
+      0.315,
+      0.9125
+     ],
+     "size": [
+      0.028939,
+      0.48,
+      0.007
+     ]
+    },
+    {
+     "name": "Sink rear rim",
+     "center": [
+      0.48,
+      0.09,
+      0.9125
+     ],
+     "size": [
+      0.682123,
+      0.03,
+      0.007
+     ]
+    },
+    {
+     "name": "Sink front rim",
+     "center": [
+      0.48,
+      0.54,
+      0.9125
+     ],
+     "size": [
+      0.682123,
+      0.03,
+      0.007
+     ]
+    },
+    {
+     "name": "Faucet base",
+     "center": [
+      0.48,
+      0.0615,
+      0.9195
+     ],
+     "size": [
+      0.08,
+      0.043,
+      0.009
+     ]
+    },
+    {
+     "name": "Upper right back",
+     "center": [
+      -0.3,
+      0.03,
+      1.735
+     ],
+     "size": [
+      0.6,
+      0.02,
+      0.72
+     ]
+    },
+    {
+     "name": "Upper right left side",
+     "center": [
+      -0.01,
+      0.185,
+      1.735
+     ],
+     "size": [
+      0.02,
+      0.29,
+      0.76
+     ]
+    },
+    {
+     "name": "Upper right right side",
+     "center": [
+      -0.59,
+      0.185,
+      1.735
+     ],
+     "size": [
+      0.02,
+      0.29,
+      0.76
+     ]
+    },
+    {
+     "name": "Upper right ceiling",
+     "center": [
+      -0.3,
+      0.18,
+      2.105
+     ],
+     "size": [
+      0.56,
+      0.28,
+      0.02
+     ]
+    },
+    {
+     "name": "Upper right floor",
+     "center": [
+      -0.3,
+      0.18,
+      1.4
+     ],
+     "size": [
+      0.56,
+      0.28,
+      0.02
+     ]
+    },
+    {
+     "name": "Upper right shelf 1",
+     "center": [
+      -0.3,
+      0.18,
+      1.62
+     ],
+     "size": [
+      0.56,
+      0.28,
+      0.02
+     ]
+    },
+    {
+     "name": "Upper right shelf 2",
+     "center": [
+      -0.3,
+      0.18,
+      1.84
+     ],
+     "size": [
+      0.56,
+      0.28,
+      0.02
+     ]
+    },
+    {
+     "name": "Upper right top frame",
+     "center": [
+      -0.3,
+      0.32,
+      2.09
+     ],
+     "size": [
+      0.6,
+      0.02,
+      0.05
+     ]
+    },
+    {
+     "name": "Upper right bottom frame",
+     "center": [
+      -0.3,
+      0.32,
+      1.3825
+     ],
+     "size": [
+      0.6,
+      0.02,
+      0.055
+     ]
+    },
+    {
+     "name": "Upper right vertical frame",
+     "center": [
+      -0.02,
+      0.32,
+      1.7375
+     ],
+     "size": [
+      0.04,
+      0.02,
+      0.655
+     ]
+    },
+    {
+     "name": "Upper right vertical frame",
+     "center": [
+      -0.58,
+      0.32,
+      1.7375
+     ],
+     "size": [
+      0.04,
+      0.02,
+      0.655
+     ]
+    },
+    {
+     "name": "Center upper box",
+     "center": [
+      0.45,
+      0.175,
+      1.89
+     ],
+     "size": [
+      0.9,
+      0.31,
+      0.45
+     ]
+    },
+    {
+     "name": "Left upper box",
+     "center": [
+      1.2,
+      0.175,
+      1.735
+     ],
+     "size": [
+      0.6,
+      0.31,
+      0.76
+     ]
+    },
+    {
+     "name": "Sink base left side",
+     "center": [
+      0.89,
+      0.3075,
+      0.485
+     ],
+     "size": [
+      0.02,
+      0.565,
+      0.77
+     ]
+    },
+    {
+     "name": "Sink base right side",
+     "center": [
+      0.01,
+      0.3075,
+      0.485
+     ],
+     "size": [
+      0.02,
+      0.565,
+      0.77
+     ]
+    },
+    {
+     "name": "Sink base rear",
+     "center": [
+      0.45,
+      0.035,
+      0.485
+     ],
+     "size": [
+      0.86,
+      0.02,
+      0.77
+     ]
+    },
+    {
+     "name": "Sink base floor",
+     "center": [
+      0.45,
+      0.3075,
+      0.11
+     ],
+     "size": [
+      0.86,
+      0.525,
+      0.02
+     ]
+    },
+    {
+     "name": "Sink bowl bottom",
+     "center": [
+      0.48,
+      0.315,
+      0.721967
+     ],
+     "size": [
+      0.68419,
+      0.422,
+      0.007333
+     ]
+    },
+    {
+     "name": "Sink bowl right wall",
+     "center": [
+      0.159092,
+      0.315,
+      0.816769
+     ],
+     "size": [
+      0.046508,
+      0.422,
+      0.192747
+     ]
+    },
+    {
+     "name": "Sink bowl left wall",
+     "center": [
+      0.800908,
+      0.315,
+      0.816769
+     ],
+     "size": [
+      0.046508,
+      0.422,
+      0.192747
+     ]
+    },
+    {
+     "name": "Sink bowl rear wall",
+     "center": [
+      0.48,
+      0.1245,
+      0.816769
+     ],
+     "size": [
+      0.68419,
+      0.045,
+      0.192747
+     ]
+    },
+    {
+     "name": "Sink bowl front wall",
+     "center": [
+      0.48,
+      0.5055,
+      0.816769
+     ],
+     "size": [
+      0.68419,
+      0.045,
+      0.192747
+     ]
+    },
+    {
+     "name": "Curved faucet",
+     "center": [
+      0.568,
+      0.062,
+      1.0945
+     ],
+     "size": [
+      0.2,
+      0.024,
+      0.355
+     ]
+    },
+    {
+     "name": "Dishwasher pull",
+     "center": [
+      1.2,
+      0.634,
+      0.792
+     ],
+     "size": [
+      0.38,
+      0.018,
+      0.018
+     ]
+    }
+   ]
+  },
+  "room": {
+   "origin": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "boxes": [
+    {
+     "name": "Floor",
+     "center": [
+      0.45,
+      0.79,
+      -0.03
+     ],
+     "size": [
+      3.3,
+      1.82,
+      0.06
+     ]
+    },
+    {
+     "name": "Rear wall",
+     "center": [
+      0.48,
+      -0.0325,
+      1.24
+     ],
+     "size": [
+      2.34,
+      0.065,
+      2.48
+     ]
+    },
+    {
+     "name": "Right wall",
+     "center": [
+      -0.6825,
+      0.44,
+      1.24
+     ],
+     "size": [
+      0.065,
+      0.88,
+      2.48
+     ]
+    }
+   ]
+  },
+  "lower_left_door": {
+   "origin": [
+    -0.02,
+    0.604,
+    0.105
+   ],
+   "boxes": [
+    {
+     "name": "Lower left closed door leaf",
+     "center": [
+      -0.139,
+      0.0,
+      0.29
+     ],
+     "size": [
+      0.278,
+      0.02,
+      0.58
+     ]
+    },
+    {
+     "name": "Lower left closed door left",
+     "center": [
+      -0.0225,
+      0.014,
+      0.29
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.58
+     ]
+    },
+    {
+     "name": "Lower left closed door right",
+     "center": [
+      -0.2555,
+      0.014,
+      0.29
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.58
+     ]
+    },
+    {
+     "name": "Lower left closed door bottom",
+     "center": [
+      -0.139,
+      0.014,
+      0.0225
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Lower left closed door top",
+     "center": [
+      -0.139,
+      0.014,
+      0.5575
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Lower left closed door handle",
+     "center": [
+      -0.236,
+      0.044,
+      0.29
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Lower left closed door handle mount",
+     "center": [
+      -0.236,
+      0.0295,
+      0.215
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Lower left closed door handle mount.001",
+     "center": [
+      -0.236,
+      0.0295,
+      0.365
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "lower_right_door": {
+   "origin": [
+    -0.58,
+    0.604,
+    0.105
+   ],
+   "boxes": [
+    {
+     "name": "Lower right closed door leaf",
+     "center": [
+      0.139,
+      0.0,
+      0.29
+     ],
+     "size": [
+      0.278,
+      0.02,
+      0.58
+     ]
+    },
+    {
+     "name": "Lower right closed door left",
+     "center": [
+      0.2555,
+      0.014,
+      0.29
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.58
+     ]
+    },
+    {
+     "name": "Lower right closed door right",
+     "center": [
+      0.0225,
+      0.014,
+      0.29
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.58
+     ]
+    },
+    {
+     "name": "Lower right closed door bottom",
+     "center": [
+      0.139,
+      0.014,
+      0.0225
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Lower right closed door top",
+     "center": [
+      0.139,
+      0.014,
+      0.5575
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Lower right closed door handle",
+     "center": [
+      0.236,
+      0.044,
+      0.29
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Lower right closed door handle mount",
+     "center": [
+      0.236,
+      0.0295,
+      0.215
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Lower right closed door handle mount.001",
+     "center": [
+      0.236,
+      0.0295,
+      0.365
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "sink_left_door": {
+   "origin": [
+    0.88,
+    0.603,
+    0.115
+   ],
+   "boxes": [
+    {
+     "name": "Sink base left closed door leaf",
+     "center": [
+      -0.214,
+      0.0,
+      0.2875
+     ],
+     "size": [
+      0.428,
+      0.02,
+      0.575
+     ]
+    },
+    {
+     "name": "Sink base left closed door left",
+     "center": [
+      -0.0225,
+      0.014,
+      0.2875
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.575
+     ]
+    },
+    {
+     "name": "Sink base left closed door right",
+     "center": [
+      -0.4055,
+      0.014,
+      0.2875
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.575
+     ]
+    },
+    {
+     "name": "Sink base left closed door bottom",
+     "center": [
+      -0.214,
+      0.014,
+      0.0225
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Sink base left closed door top",
+     "center": [
+      -0.214,
+      0.014,
+      0.5525
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Sink base left closed door handle",
+     "center": [
+      -0.386,
+      0.044,
+      0.2875
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Sink base left closed door handle mount",
+     "center": [
+      -0.386,
+      0.0295,
+      0.2125
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Sink base left closed door handle mount.001",
+     "center": [
+      -0.386,
+      0.0295,
+      0.3625
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "sink_right_door": {
+   "origin": [
+    0.02,
+    0.603,
+    0.115
+   ],
+   "boxes": [
+    {
+     "name": "Sink base right closed door leaf",
+     "center": [
+      0.214,
+      0.0,
+      0.2875
+     ],
+     "size": [
+      0.428,
+      0.02,
+      0.575
+     ]
+    },
+    {
+     "name": "Sink base right closed door left",
+     "center": [
+      0.4055,
+      0.014,
+      0.2875
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.575
+     ]
+    },
+    {
+     "name": "Sink base right closed door right",
+     "center": [
+      0.0225,
+      0.014,
+      0.2875
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.575
+     ]
+    },
+    {
+     "name": "Sink base right closed door bottom",
+     "center": [
+      0.214,
+      0.014,
+      0.0225
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Sink base right closed door top",
+     "center": [
+      0.214,
+      0.014,
+      0.5525
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Sink base right closed door handle",
+     "center": [
+      0.386,
+      0.044,
+      0.2875
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Sink base right closed door handle mount",
+     "center": [
+      0.386,
+      0.0295,
+      0.2125
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Sink base right closed door handle mount.001",
+     "center": [
+      0.386,
+      0.0295,
+      0.3625
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "upper_right_unit_left_door": {
+   "origin": [
+    -0.02,
+    0.344,
+    1.37
+   ],
+   "boxes": [
+    {
+     "name": "Upper left open door leaf",
+     "center": [
+      -0.139,
+      0.0,
+      0.365
+     ],
+     "size": [
+      0.278,
+      0.02,
+      0.73
+     ]
+    },
+    {
+     "name": "Upper left open door left",
+     "center": [
+      -0.0225,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Upper left open door right",
+     "center": [
+      -0.2555,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Upper left open door bottom",
+     "center": [
+      -0.139,
+      0.014,
+      0.022813
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Upper left open door top",
+     "center": [
+      -0.139,
+      0.014,
+      0.707187
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Upper left open door handle",
+     "center": [
+      -0.236,
+      0.044,
+      0.365
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Upper left open door handle mount",
+     "center": [
+      -0.236,
+      0.0295,
+      0.29
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Upper left open door handle mount.001",
+     "center": [
+      -0.236,
+      0.0295,
+      0.44
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "upper_right_unit_right_door": {
+   "origin": [
+    -0.58,
+    0.344,
+    1.37
+   ],
+   "boxes": [
+    {
+     "name": "Upper right open door leaf",
+     "center": [
+      0.139,
+      0.0,
+      0.365
+     ],
+     "size": [
+      0.278,
+      0.02,
+      0.73
+     ]
+    },
+    {
+     "name": "Upper right open door left",
+     "center": [
+      0.2555,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Upper right open door right",
+     "center": [
+      0.0225,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Upper right open door bottom",
+     "center": [
+      0.139,
+      0.014,
+      0.022813
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Upper right open door top",
+     "center": [
+      0.139,
+      0.014,
+      0.707187
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Upper right open door handle",
+     "center": [
+      0.236,
+      0.044,
+      0.365
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Upper right open door handle mount",
+     "center": [
+      0.236,
+      0.0295,
+      0.29
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Upper right open door handle mount.001",
+     "center": [
+      0.236,
+      0.0295,
+      0.44
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "center_upper_left_door": {
+   "origin": [
+    0.88,
+    0.344,
+    1.68
+   ],
+   "boxes": [
+    {
+     "name": "Center upper left door leaf",
+     "center": [
+      -0.214,
+      0.0,
+      0.21
+     ],
+     "size": [
+      0.428,
+      0.02,
+      0.42
+     ]
+    },
+    {
+     "name": "Center upper left door left",
+     "center": [
+      -0.0225,
+      0.014,
+      0.21
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.42
+     ]
+    },
+    {
+     "name": "Center upper left door right",
+     "center": [
+      -0.4055,
+      0.014,
+      0.21
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.42
+     ]
+    },
+    {
+     "name": "Center upper left door bottom",
+     "center": [
+      -0.214,
+      0.014,
+      0.0225
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Center upper left door top",
+     "center": [
+      -0.214,
+      0.014,
+      0.3975
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Center upper left door handle",
+     "center": [
+      -0.386,
+      0.044,
+      0.21
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Center upper left door handle mount",
+     "center": [
+      -0.386,
+      0.0295,
+      0.135
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Center upper left door handle mount.001",
+     "center": [
+      -0.386,
+      0.0295,
+      0.285
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "center_upper_right_door": {
+   "origin": [
+    0.02,
+    0.344,
+    1.68
+   ],
+   "boxes": [
+    {
+     "name": "Center upper right door leaf",
+     "center": [
+      0.214,
+      0.0,
+      0.21
+     ],
+     "size": [
+      0.428,
+      0.02,
+      0.42
+     ]
+    },
+    {
+     "name": "Center upper right door left",
+     "center": [
+      0.4055,
+      0.014,
+      0.21
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.42
+     ]
+    },
+    {
+     "name": "Center upper right door right",
+     "center": [
+      0.0225,
+      0.014,
+      0.21
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.42
+     ]
+    },
+    {
+     "name": "Center upper right door bottom",
+     "center": [
+      0.214,
+      0.014,
+      0.0225
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Center upper right door top",
+     "center": [
+      0.214,
+      0.014,
+      0.3975
+     ],
+     "size": [
+      0.338,
+      0.008,
+      0.045
+     ]
+    },
+    {
+     "name": "Center upper right door handle",
+     "center": [
+      0.386,
+      0.044,
+      0.21
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Center upper right door handle mount",
+     "center": [
+      0.386,
+      0.0295,
+      0.135
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Center upper right door handle mount.001",
+     "center": [
+      0.386,
+      0.0295,
+      0.285
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "left_upper_left_door": {
+   "origin": [
+    1.48,
+    0.344,
+    1.37
+   ],
+   "boxes": [
+    {
+     "name": "Left upper left door leaf",
+     "center": [
+      -0.139,
+      0.0,
+      0.365
+     ],
+     "size": [
+      0.278,
+      0.02,
+      0.73
+     ]
+    },
+    {
+     "name": "Left upper left door left",
+     "center": [
+      -0.0225,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Left upper left door right",
+     "center": [
+      -0.2555,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Left upper left door bottom",
+     "center": [
+      -0.139,
+      0.014,
+      0.022813
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Left upper left door top",
+     "center": [
+      -0.139,
+      0.014,
+      0.707187
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Left upper left door handle",
+     "center": [
+      -0.236,
+      0.044,
+      0.365
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Left upper left door handle mount",
+     "center": [
+      -0.236,
+      0.0295,
+      0.29
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Left upper left door handle mount.001",
+     "center": [
+      -0.236,
+      0.0295,
+      0.44
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "left_upper_right_door": {
+   "origin": [
+    0.92,
+    0.344,
+    1.37
+   ],
+   "boxes": [
+    {
+     "name": "Left upper right door leaf",
+     "center": [
+      0.139,
+      0.0,
+      0.365
+     ],
+     "size": [
+      0.278,
+      0.02,
+      0.73
+     ]
+    },
+    {
+     "name": "Left upper right door left",
+     "center": [
+      0.2555,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Left upper right door right",
+     "center": [
+      0.0225,
+      0.014,
+      0.365
+     ],
+     "size": [
+      0.045,
+      0.008,
+      0.73
+     ]
+    },
+    {
+     "name": "Left upper right door bottom",
+     "center": [
+      0.139,
+      0.014,
+      0.022813
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Left upper right door top",
+     "center": [
+      0.139,
+      0.014,
+      0.707187
+     ],
+     "size": [
+      0.188,
+      0.008,
+      0.045625
+     ]
+    },
+    {
+     "name": "Left upper right door handle",
+     "center": [
+      0.236,
+      0.044,
+      0.365
+     ],
+     "size": [
+      0.012,
+      0.012,
+      0.18
+     ]
+    },
+    {
+     "name": "Left upper right door handle mount",
+     "center": [
+      0.236,
+      0.0295,
+      0.29
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    },
+    {
+     "name": "Left upper right door handle mount.001",
+     "center": [
+      0.236,
+      0.0295,
+      0.44
+     ],
+     "size": [
+      0.01,
+      0.029,
+      0.01
+     ]
+    }
+   ]
+  },
+  "drawer": {
+   "origin": [
+    -0.3,
+    0.593,
+    0.712
+   ],
+   "boxes": [
+    {
+     "name": "Closed drawer box",
+     "center": [
+      0.0,
+      -0.2755,
+      0.073
+     ],
+     "size": [
+      0.556,
+      0.551,
+      0.146
+     ]
+    },
+    {
+     "name": "Closed lower right drawer front",
+     "center": [
+      0.0,
+      0.0105,
+      0.074
+     ],
+     "size": [
+      0.56,
+      0.021,
+      0.148
+     ]
+    },
+    {
+     "name": "Drawer handle",
+     "center": [
+      -0.0,
+      0.053,
+      0.075
+     ],
+     "size": [
+      0.16,
+      0.012,
+      0.012
+     ]
+    },
+    {
+     "name": "Drawer handle mounts",
+     "center": [
+      0.07,
+      0.037,
+      0.075
+     ],
+     "size": [
+      0.01,
+      0.032,
+      0.01
+     ]
+    },
+    {
+     "name": "Drawer handle mounts.001",
+     "center": [
+      -0.07,
+      0.037,
+      0.075
+     ],
+     "size": [
+      0.01,
+      0.032,
+      0.01
+     ]
+    }
+   ]
+  }
+ }
+}
